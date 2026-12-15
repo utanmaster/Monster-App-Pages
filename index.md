@@ -4,7 +4,7 @@ title: Privacy policy
 
 # Monsterling privacy policy
 
-Effective date: 14 December 2026.
+Effective date: 15 December 2026.
 
 Monsterling is a monster-raising game for Android. It works entirely on your phone. There are no accounts, no servers
 and no internet connection: the app does not have Android's permission to use the internet, so it cannot send
@@ -64,6 +64,13 @@ turn it off in your phone's backup settings.
 
 If you export your save, it is written as a file to the place you pick, and only there. What happens to it next is
 up to you.
+
+## Purchases
+
+The game may offer one optional purchase, the supporter pack: extra looks for your monsters that change nothing in
+play. If you buy it, Google Play handles the purchase, under Google's own terms and privacy policy, through the Play
+Store app. The game never sees your payment details. It only asks Google Play whether you own the pack, and records
+the answer in your save so the pieces work offline.
 
 ## Children
 
